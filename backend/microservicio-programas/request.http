@@ -1,0 +1,21 @@
+PUT http://localhost:8106/api/programas/editar-programa/69310e61731e8480ed8ada8e HTTP/1.1
+Content-Type: application/json
+
+{
+    "nombre": "Tecnologías de la Información",
+    "descripcion": "Carrera Dedicada a Sistemas",
+    "clave": "DTAI"
+}
+
+###
+GET http://localhost:8106/api/programas/listar-programas HTTP/1.1
+
+###
+POST http://localhost:8106/api/programas/agregar-programa  HTTP/1.1
+Content-Type: application/json
+
+{
+    "nombre": "Tecnologías de la Información",
+    "descripcion": "Carrera Dedicada a Sistemas",
+    "clave": "TI"
+}

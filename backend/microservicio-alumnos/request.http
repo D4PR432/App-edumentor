@@ -1,0 +1,26 @@
+PUT http://localhost:8103/api/alumnos/editar-alumno/69311e64bfb7741c39d5ecf6 HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+
+{
+    "nombre": "Erwin Morales",
+    "tema": "Desarrollo de APIs"
+}
+
+###
+POST http://localhost:8103/api/alumnos/solicitar-asesoria HTTP/1.1
+Content-Type: application/json
+
+{
+    "nombre": "Adonai Lorenzo",
+    "tema": "Desarrollo Web",
+    "materiaId": "6931128231a6629acbb21cb7",
+    "profesorId": "69311818de9d213236bfe3c4",
+    "grupoId": "69311b7095dbcb6d96a75e0d"
+}
+
+###
+GET http://localhost:8103/api/alumnos/listar-alumnos HTTP/1.1
+
+###
+GET http://localhost:8103/api/alumnos/buscar-usuarioid/693142823aac98c15a75029e HTTP/1.1

@@ -1,0 +1,28 @@
+PUT http://localhost:8102/api/usuarios/editar/6931225a3aac98c15a750253 HTTP/1.1
+Content-Type: application/json
+
+{
+  "matricula": "2023171050",
+  "nombre": "Adonai Lorenzo Nuñes",
+  "email": "20220371095",
+  "rol": "Admin"
+}
+
+
+###
+GET http://localhost:8102/api/usuarios/listar-usuarios HTTP/1.1
+
+###
+POST http://localhost:8102/api/usuarios/agregar  HTTP/1.1
+Content-Type: application/json
+
+{
+  "matricula": "2023171051",
+  "nombre": "Erwin Javier Martinez Morales",
+  "email": "2023171051@uteq.edu.mx",
+  "password": "moreess",
+  "rol": "Alumno"
+}
+
+###
+GET http://localhost:8102/api/usuarios/buscar-usuario/693142823aac98c15a75029e HTTP/1.1

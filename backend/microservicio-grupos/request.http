@@ -1,0 +1,21 @@
+GET http://localhost:8105/api/grupos/listar-grupos HTTP/1.1
+
+###
+POST http://localhost:8105/api/grupos/agregar-grupo HTTP/1.1
+Content-Type: application/json
+
+{
+    "nombre": "IDGS12",
+    "clave": "IDGS",
+    "programaId": "69310e61731e8480ed8ada8e"
+}
+
+###
+PUT http://localhost:8105/api/grupos/editar-grupo/69311b7095dbcb6d96a75e0d HTTP/1.1
+Content-Type: application/json
+
+{
+    "nombre": "IDGS10",
+    "clave": "IDGS10",
+    "programaId": "69311be0731e8480ed8ada91"
+}

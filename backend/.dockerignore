@@ -1,0 +1,12 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+**/.git
+**/.gitignore
+**/.mvn
+**/mvnw
+**/mvnw.cmd
+**/HELP.md
+**/request.http
+**/README.md
+**/*.md
+
